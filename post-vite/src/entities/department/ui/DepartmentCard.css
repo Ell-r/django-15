@@ -1,0 +1,17 @@
+.department-card{
+    border-radius:10px;
+    background: rgba(120, 163, 214, 0.38);
+    display: flex;
+    flex-direction: column;
+    width: 300px;
+    justify-content: center;
+    box-sizing: border-box;
+    box-shadow: 0 10px 10px rgba(0, 0, 0, 0.1);
+    transition: 0.3s ease;
+}
+
+
+.department-card .content{
+    padding: 30px;
+    color: #838383;
+}
